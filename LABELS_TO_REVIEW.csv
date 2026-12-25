@@ -1,0 +1,56 @@
+path,why
+test/Peach leaf/rose_tree_220430.jpg,file name says rose
+test/Raspberry leaf/iron-deficiency-raspberry-leaf-chlorosis-isolated-32457798.jpg,nutrient deficiency in a healthy class
+test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg,file name says canker
+train/Apple rust leaf/apples_black-rot_01_zoom.jpg,file name says black rot
+train/Bell_pepper leaf spot/gray-leaf-spot-disease-on-260nw-559799659.jpg,file name says gray leaf spot
+train/Cherry leaf/Cherry%20Sweet%20N%20deficiency%20closeup%20Brubaker%202004.JPG.jpg,nutrient deficiency in a healthy class
+train/Corn Gray leaf spot/Figure%201%20Gray%20leaf%20spot%20and%20Northern%20corn%20leaf%20blight.jpg,figure shows both gray leaf spot and northern leaf blight
+train/Corn leaf blight/2014-07-23-corngosswilt.jpg,file name says Goss's wilt
+train/Corn leaf blight/BacterialLeafStreakinCornImage1.png.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/Figure%202%20Foliar%20symptoms%20of%20similar%20diseases%20to%20Goss.jpg,slide/figure rather than a leaf photo
+train/Corn leaf blight/Risk+factors+for+Goss%E2%80%99s+wilt+and+leaf+blight+Percent+surface+residue.jpg,slide/figure rather than a leaf photo
+train/Corn leaf blight/anthracnoseblight.jpg,file name says anthracnose
+train/Corn leaf blight/bacterial-corn-1.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/bacterial-leaf-streak-corn.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/bacterial-leaf-streak-of-corn-450-F1.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/bacterial-leaf-streak-of-corn.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/corn-bacterial-leaf-streak-V4-AdamsCnty-THartman-F1a.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/corn-bacterial-leaf-streak-backlit-severe-lesions.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/corn-bacterial-leaf-streak-f1.JPG.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/corn-bacterial-leaf-streak-f4.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/corn-bacterial-leaf-streak-f7a-b.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/corn-bacterial-leaf-streak-narrow-stripes.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/corn-bacterial-leaf-streak-zoomed.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/corn-mature-bacterial-leaf-streak.jpg,file name says bacterial leaf streak
+train/Corn leaf blight/gosswilt_TMB.jpg,file name says Goss's wilt
+train/Corn leaf blight/smaller-Septoria2.jpg,file name says Septoria; may not be corn
+train/Potato leaf early blight/pe-mi-lateblightleaf.jpg,file name says late blight; crop unclear
+train/Potato leaf late blight/b3a52d4eda0deedc34260c4dee847a5b.jpg,a copy of this photo was named early_blight
+train/Raspberry leaf/Black%20raspberry%20late%20leaf%20rust%2008F.JPG.jpg,file name says leaf rust
+train/Raspberry leaf/Black%20raspberry%20late%20leaf%20rust%20top%20view05F.JPG.jpg,file name says leaf rust
+train/Raspberry leaf/iron-deficiency-symptoms-on-autumn-fruiting-raspberry-leaf-uk-garden-E4W76G.jpg,nutrient deficiency in a healthy class
+train/Raspberry leaf/iron-deficiency-symptoms-on-autumn-fruiting-raspberry-leaf-uk-garden-E4W77P.jpg,nutrient deficiency in a healthy class
+train/Raspberry leaf/raspberryleafrust1.jpg,file name says leaf rust
+train/Raspberry leaf/yellow-raspberry-leaf-chlorosis-nutrient-deficiency-probably-lack-iron-gardening-proble-843da192.jpg,nutrient deficiency in a healthy class
+train/Soyabean leaf/KDeficientSoyBean.jpg,nutrient deficiency in a healthy class
+train/Soyabean leaf/downy-mildew-on-soybeans-2csq9n7.jpg,file name says downy mildew
+train/Soyabean leaf/kdeficiency2.jpg,nutrient deficiency in a healthy class
+train/Soyabean leaf/kdeficiency4.jpg,nutrient deficiency in a healthy class
+train/Soyabean leaf/soybean-potassium-deficiency-2.jpg,nutrient deficiency in a healthy class
+train/Squash Powdery mildew leaf/Mildew-on-cucumber-leaf-1024x768.jpg,"file name says cucumber, not squash"
+train/Squash Powdery mildew leaf/Powdery-Mildew-on-Cucumber-Leaf.jpg,"file name says cucumber, not squash"
+train/Squash Powdery mildew leaf/curcurbit-powdery-mildew-erysiphe-or-sphaerotheca-on-cucumber-leaf-B5NP51.jpg,"file name says cucumber, not squash"
+train/Tomato Septoria leaf spot/gray-leaf-spot.jpg,file name says gray leaf spot
+train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,file name says bacterial canker
+train/Tomato leaf bacterial spot/CankerFoliar-copy-50-QUALITY-122b09b.jpg,file name says bacterial canker
+train/Tomato leaf bacterial spot/CankerRhiemsFiring1-copy-50-QUALITY-16lcw30.jpg,file name says bacterial canker
+train/Tomato leaf bacterial spot/Tomato-Canker-Marginal-Necrosis-Leaf-GH-Guat-50-QUALITY-10e6dzu.jpg,file name says bacterial canker
+train/Tomato leaf bacterial spot/bac-canker.jpg,file name says bacterial canker
+train/Tomato leaf/Bacterial-leaf-spot-transplants1.jpg,file name says bacterial leaf spot; healthy class
+train/Tomato mold leaf/gray-leaf-spot-300x225.jpg,file name says gray leaf spot
+train/Tomato mold leaf/tomato-gray-leaf-spot.jpg,file name says gray leaf spot
+train/Tomato two spotted spider mites leaf/comparing-diseases-4-canker-tomato-1y51ejs.jpg,composite figure of several diseases
+train/grape leaf black rot/2009+06+069+Downy+mildew.jpg,file name says a different disease
+train/grape leaf black rot/8-21-Anthracnose-shotholing-ANNEMIEK.jpg,file name says a different disease
+train/grape leaf black rot/fungus_rust.jpg,file name says a different disease
